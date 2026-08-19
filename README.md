@@ -1,4 +1,4 @@
-# Orbit — Separated Frontend Files
+# Orbit —  Frontend Files
 
 Files:
 - `index.html` — page structure
